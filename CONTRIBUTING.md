@@ -19,13 +19,11 @@ Thanks for your interest in improving these examples and tests.
 - Write prose in American English (color, behavior, organize, catalog, center, license, gray),
   in Markdown files and in notebook Markdown cells. Code, identifiers, URLs, file names, proper
   nouns and text quoted verbatim from a third party (such as `THIRD_PARTY_NOTICES.md`) stay as
-  they are. `tools/us_english.py` lists any British spelling it finds, and `--fix` rewrites them;
-  an exception goes in `tools/us_english_allow.tsv` with its reason.
-- Run the notebook and spelling checks before opening a pull request:
+  they are.
+- Run the notebook check before opening a pull request:
 
   ```bash
   python tools/check_notebooks.py
-  python tools/us_english.py --allow tools/us_english_allow.tsv README.md CONTRIBUTING.md SECURITY.md llms.txt docs demo_notebooks ray_patterns package_tests
   ```
 
 ## Adding a package test
