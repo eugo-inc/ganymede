@@ -3,6 +3,7 @@
   "kind": "shared-libs-only",
   "expected_artifacts": [
     "lib64/libaws-cpp-sdk-core.so",
+    "lib64/libaws-cpp-sdk-s3-crt.so",
     "include/aws/core/Aws.h"
   ],
   "expected_artifact_globs": [],

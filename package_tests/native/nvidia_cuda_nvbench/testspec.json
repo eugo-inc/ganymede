@@ -1,0 +1,41 @@
+{
+  "name": "nvidia_cuda_nvbench",
+  "kind": "shared-and-static-libs-with-cli",
+  "expected_artifacts": [
+    "lib64/libnvbench.so",
+    "lib64/libnvbench_main.a",
+    "bin/nvbench-ctl",
+    "include/nvbench/nvbench.cuh",
+    "include/nvbench/version.cuh",
+    "include/nvbench/detail/git_revision.cuh",
+    "lib64/cmake/nvbench/nvbench-config.cmake",
+    "lib64/cmake/nvbench/nvbench-targets.cmake"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libnvbench.so"
+  ],
+  "static_archives_must_be_pic": true,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main_header.cpp",
+      "language": "cpp",
+      "extra_cflags": [
+        "-I{cuda_home}/include"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_devices.cpp",
+      "language": "cpp",
+      "link_with": [
+        "nvbench"
+      ],
+      "extra_cflags": [
+        "-I{cuda_home}/include"
+      ],
+      "runtime_timeout_s": 30.0,
+      "requires": "gpu"
+    }
+  ]
+}

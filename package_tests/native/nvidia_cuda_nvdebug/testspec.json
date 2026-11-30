@@ -1,0 +1,14 @@
+{
+  "name": "nvidia_cuda_nvdebug",
+  "kind": "cli-tool-only",
+  "expected_artifacts": [
+    "bin/nvdebug",
+    "bin/config.yaml",
+    "bin/dut_config.yaml",
+    "LICENSE"
+  ],
+  "expected_artifact_globs": [],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": []
+}

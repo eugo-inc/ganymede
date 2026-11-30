@@ -23,7 +23,7 @@
     "args": [
       "--version"
     ],
-    "expect_stdout_contains": "git version 2.56.0"
+    "expect_stdout_contains": "git version 2.56.1"
   },
   "test_programs": []
 }

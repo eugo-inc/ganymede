@@ -1,0 +1,25 @@
+{
+  "name": "nvidia_cuda_cutensor",
+  "kind": "shared-and-static-libs",
+  "expected_artifacts": [
+    "lib64/libcutensor/13/libcutensor.so",
+    "lib64/libcutensor/13/libcutensor.so.2",
+    "lib64/libcutensor/13/libcutensor_static.a",
+    "lib64/libcutensor/13/libcutensorMg.so",
+    "lib64/libcutensor/13/libcutensorMg.so.2",
+    "lib64/libcutensor/13/libcutensorMp.so",
+    "lib64/libcutensor/13/libcutensorMp.so.2",
+    "include/libcutensor/13/cutensor.h",
+    "include/libcutensor/13/cutensorMg.h",
+    "include/libcutensor/13/cutensorMp.h"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libcutensor/13/libcutensor.so.2.*",
+    "lib64/libcutensor/13/libcutensor.so.2",
+    "lib64/libcutensor/13/libcutensorMg.so.2",
+    "lib64/libcutensor/13/libcutensorMp.so.2"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": []
+}

@@ -1,0 +1,25 @@
+{
+  "name": "asmjit",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "lib64/libasmjit.so",
+    "include/asmjit/asmjit.h",
+    "include/asmjit/a64.h",
+    "include/asmjit/x86.h",
+    "lib64/cmake/asmjit/asmjit-config.cmake",
+    "lib64/cmake/asmjit/asmjit-config-release.cmake"
+  ],
+  "expected_artifact_globs": [],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.cpp",
+      "language": "cpp",
+      "link_with": [
+        "asmjit"
+      ],
+      "runtime_timeout_s": 10.0
+    }
+  ]
+}
