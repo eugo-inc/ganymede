@@ -15,7 +15,7 @@ int main() {
         std::fprintf(stderr, "unexpected NVBench version %d.%d\n", NVBENCH_VERSION_MAJOR, NVBENCH_VERSION_MINOR);
         return 1;
     }
-    if (std::strncmp(NVBENCH_GIT_SHA1, "647527829652981138e712a7938a4056b8670a79", 40) != 0) {
+    if (std::strncmp(NVBENCH_GIT_SHA1, "ee1dbedefbf892a63244b9fa17b5c06d61188d96", 40) != 0) {
         std::fprintf(stderr, "unexpected NVBench commit %s\n", NVBENCH_GIT_SHA1);
         return 1;
     }

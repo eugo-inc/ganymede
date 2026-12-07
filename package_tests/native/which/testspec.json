@@ -12,7 +12,7 @@
     "args": [
       "--version"
     ],
-    "expect_stdout_contains": "GNU which v2.25"
+    "expect_stdout_contains": "GNU which v2.26"
   },
   "test_programs": []
 }

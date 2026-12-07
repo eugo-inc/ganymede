@@ -1,0 +1,27 @@
+{
+  "name": "simdjson",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "lib64/libsimdjson.so",
+    "include/simdjson.h",
+    "lib64/cmake/simdjson/simdjson-config.cmake",
+    "lib64/cmake/simdjson/simdjson-config-version.cmake",
+    "lib64/cmake/simdjson/simdjsonTargets.cmake",
+    "lib64/pkgconfig/simdjson.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libsimdjson.so.*"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.cpp",
+      "language": "cpp",
+      "link_with": [
+        "simdjson"
+      ],
+      "runtime_timeout_s": 10.0
+    }
+  ]
+}

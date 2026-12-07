@@ -1,0 +1,36 @@
+{
+  "name": "cliquer",
+  "kind": "shared-libs-with-cli",
+  "expected_artifacts": [
+    "bin/cl",
+    "include/cliquer/cliquer.h",
+    "include/cliquer/cliquerconf.h",
+    "include/cliquer/graph.h",
+    "include/cliquer/misc.h",
+    "include/cliquer/reorder.h",
+    "include/cliquer/set.h",
+    "lib64/libcliquer.so",
+    "lib64/libcliquer.so.1",
+    "lib64/pkgconfig/libcliquer.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libcliquer.so.1"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": {
+    "command": "bin/cl",
+    "args": [
+      "-h"
+    ],
+    "expect_stdout_contains": "Usage:"
+  },
+  "test_programs": [
+    {
+      "source": "main.c",
+      "language": "c",
+      "link_with": [
+        "cliquer"
+      ]
+    }
+  ]
+}
