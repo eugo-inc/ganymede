@@ -4,10 +4,10 @@
   "expected_artifacts": [
     "include/mdspan/mdspan.hpp",
     "include/mdspan/mdarray.hpp",
-    "include/experimental/__p0009_bits/config.hpp",
-    "include/experimental/__p0009_bits/mdspan.hpp",
-    "include/experimental/__p0009_bits/layout_stride.hpp",
-    "include/experimental/__p2630_bits/submdspan.hpp",
+    "include/mdspan/impl/config.hpp",
+    "include/mdspan/impl/mdspan.hpp",
+    "include/mdspan/impl/layout_stride.hpp",
+    "include/mdspan/impl/submdspan.hpp",
     "lib64/cmake/mdspan/mdspanConfig.cmake",
     "lib64/cmake/mdspan/mdspanConfigVersion.cmake",
     "lib64/cmake/mdspan/mdspanTargets.cmake"
