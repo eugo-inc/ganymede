@@ -10,6 +10,7 @@
     "include/nvcomp/bitcomp.h",
     "include/nvcomp/cascaded.h",
     "include/nvcomp/crc32.h",
+    "include/nvcomp/crc64.h",
     "include/nvcomp/deflate.h",
     "include/nvcomp/gdeflate.h",
     "include/nvcomp/gzip.h",
