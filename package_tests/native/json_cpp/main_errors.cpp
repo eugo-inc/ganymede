@@ -75,5 +75,22 @@ int main(void) {
         assert(!ok);
     }
 
+    {
+        const std::string deep(300, '[');
+        Json::Value root;
+        std::string errs;
+        bool ok = rdr->parse(deep.data(), deep.data() + deep.size(), &root, &errs);
+        assert(!ok);
+        assert(errs.find("stackLimit") != std::string::npos);
+    }
+
+    {
+        const std::string bad = "[-]";
+        Json::Value root;
+        std::string errs;
+        bool ok = rdr->parse(bad.data(), bad.data() + bad.size(), &root, &errs);
+        assert(!ok);
+    }
+
     return 0;
 }

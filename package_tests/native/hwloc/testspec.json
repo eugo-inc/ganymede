@@ -46,6 +46,13 @@
       "link_with": [
         "hwloc"
       ]
+    },
+    {
+      "source": "main_migrate_from_every_node.c",
+      "language": "c",
+      "link_with": [
+        "hwloc"
+      ]
     }
   ]
 }

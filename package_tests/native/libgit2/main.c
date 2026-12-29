@@ -16,7 +16,8 @@ int main(void) {
 
     int major = 0, minor = 0, rev = 0;
     assert(git_libgit2_version(&major, &minor, &rev) == 0);
-    assert(major >= 1);
+    /* The library that was loaded is the one the headers describe: the option structs differ between lines. */
+    assert(major == LIBGIT2_VERSION_MAJOR && minor == LIBGIT2_VERSION_MINOR);
 
     int features = git_libgit2_features();
     assert((features & GIT_FEATURE_THREADS) != 0);

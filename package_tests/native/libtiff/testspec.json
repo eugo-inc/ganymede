@@ -36,6 +36,14 @@
       "runtime_timeout_s": 10.0
     },
     {
+      "source": "main_jbig.c",
+      "language": "c",
+      "link_with": [
+        "tiff"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
       "source": "main_tile.c",
       "language": "c",
       "link_with": [
@@ -51,6 +59,14 @@
         "tiff"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_update.c",
+      "language": "c",
+      "link_with": [
+        "tiff"
+      ],
+      "runtime_timeout_s": 60.0
     }
   ]
 }

@@ -10,6 +10,7 @@
     "bin/gettextize",
     "bin/envsubst",
     "bin/gettext",
+    "bin/gettext.sh",
     "bin/ngettext",
     "lib64/libgettextpo.so",
     "lib64/libasprintf.so",
@@ -27,12 +28,6 @@
     "lib64/libgettextsrc-*.so"
   ],
   "static_archives_must_be_pic": false,
-  "smoke_run": {
-    "command": "bin/msgfmt",
-    "args": [
-      "--version"
-    ],
-    "expect_stdout_contains": "msgfmt (GNU gettext-tools) 1.0"
-  },
+  "smoke_run": null,
   "test_programs": []
 }

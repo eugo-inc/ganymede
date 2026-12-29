@@ -4,7 +4,7 @@
   "expected_artifacts": [
     "include/taskflow/taskflow.hpp",
     "include/taskflow/core/executor.hpp",
-    "lib64/pkgconfig/taskflow.pc",
+    "share/pkgconfig/taskflow.pc",
     "share/cmake/Taskflow/TaskflowConfig.cmake"
   ],
   "expected_artifact_globs": [],

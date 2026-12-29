@@ -64,6 +64,14 @@
         "XNNPACK"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_batch_matmul.c",
+      "language": "c",
+      "link_with": [
+        "XNNPACK"
+      ],
+      "runtime_timeout_s": 10.0
     }
   ]
 }

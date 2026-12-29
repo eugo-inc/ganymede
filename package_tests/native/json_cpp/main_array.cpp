@@ -78,5 +78,16 @@ int main(void) {
     assert(parsed.size() == 5);
     assert(parsed[4].asInt() == 5);
 
+    Json::Value letters(Json::arrayValue);
+    letters.append("a");
+    letters.append("b");
+    letters.append("c");
+    assert(letters.insert(0, std::move(letters[2])));
+    assert(letters.size() == 4);
+    assert(letters[0].asString() == "c");
+    assert(letters[1].asString() == "a");
+    assert(letters[2].asString() == "b");
+    assert(letters[3].isNull());
+
     return 0;
 }

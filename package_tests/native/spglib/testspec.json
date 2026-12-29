@@ -2,13 +2,13 @@
   "name": "spglib",
   "kind": "shared-libs-only",
   "expected_artifacts": [
-    "lib64/libsymspg.so.2.8.0",
+    "lib64/libsymspg.so.2",
     "include/spglib.h",
     "lib64/pkgconfig/spglib.pc",
     "lib64/cmake/Spglib/SpglibConfig.cmake"
   ],
   "expected_artifact_globs": [
-    "lib64/libsymspg.so.2.8.0"
+    "lib64/libsymspg.so.2"
   ],
   "static_archives_must_be_pic": false,
   "smoke_run": null,

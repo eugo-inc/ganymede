@@ -27,6 +27,14 @@
         "fabric"
       ],
       "runtime_timeout_s": 30.0
+    },
+    {
+      "source": "main_receive_order_and_bounds.c",
+      "language": "c",
+      "link_with": [
+        "fabric"
+      ],
+      "runtime_timeout_s": 130.0
     }
   ]
 }

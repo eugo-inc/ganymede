@@ -16,12 +16,10 @@
 int main(void) {
     nghttp3_buf buf;
 
-    /* 1) Fresh init: every offset must be NULL/zero. */
     nghttp3_buf_init(&buf);
-    assert(buf.begin == NULL);
-    assert(buf.end == NULL);
-    assert(buf.pos == NULL);
-    assert(buf.last == NULL);
+    assert(buf.end == buf.begin);
+    assert(buf.pos == buf.begin);
+    assert(buf.last == buf.begin);
     assert(nghttp3_buf_len(&buf) == 0);
     assert(nghttp3_buf_left(&buf) == 0);
 

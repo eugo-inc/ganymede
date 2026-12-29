@@ -50,6 +50,14 @@
         "lz4"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_hc_saved_dictionary.c",
+      "language": "c",
+      "link_with": [
+        "lz4"
+      ],
+      "runtime_timeout_s": 30.0
     }
   ]
 }

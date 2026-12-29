@@ -57,6 +57,14 @@
         "fontconfig"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_security.c",
+      "language": "c",
+      "link_with": [
+        "fontconfig"
+      ],
+      "runtime_timeout_s": 10.0
     }
   ]
 }

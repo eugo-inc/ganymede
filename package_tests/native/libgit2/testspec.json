@@ -41,6 +41,17 @@
         "git2"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_sha256.c",
+      "language": "c",
+      "link_with": [
+        "git2"
+      ],
+      "extra_cflags": [
+        "-D_GNU_SOURCE"
+      ],
+      "runtime_timeout_s": 30.0
     }
   ]
 }

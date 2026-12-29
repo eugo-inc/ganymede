@@ -43,6 +43,14 @@
       "runtime_timeout_s": 10.0
     },
     {
+      "source": "main_lerc1_negative_offset.c",
+      "language": "c",
+      "link_with": [
+        "Lerc"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
       "source": "main_lossy_tolerance.c",
       "language": "c",
       "link_with": [

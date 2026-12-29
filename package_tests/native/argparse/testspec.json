@@ -1,0 +1,19 @@
+{
+  "name": "argparse",
+  "kind": "header-only",
+  "expected_artifacts": [
+    "include/argparse/argparse.hpp",
+    "lib64/cmake/argparse/argparseConfig.cmake",
+    "lib64/cmake/argparse/argparseConfig-version.cmake",
+    "lib64/pkgconfig/argparse.pc"
+  ],
+  "expected_artifact_globs": [],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.cpp",
+      "language": "cpp"
+    }
+  ]
+}

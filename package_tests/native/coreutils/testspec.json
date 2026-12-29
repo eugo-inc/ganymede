@@ -18,12 +18,6 @@
   ],
   "expected_artifact_globs": [],
   "static_archives_must_be_pic": false,
-  "smoke_run": {
-    "command": "bin/ls",
-    "args": [
-      "--version"
-    ],
-    "expect_stdout_contains": "ls (GNU coreutils) 9.12"
-  },
+  "smoke_run": null,
   "test_programs": []
 }

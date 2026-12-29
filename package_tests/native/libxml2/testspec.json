@@ -61,6 +61,28 @@
         "-I{prefix}/include/libxml2"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_security.c",
+      "language": "c",
+      "link_with": [
+        "xml2"
+      ],
+      "extra_cflags": [
+        "-I{prefix}/include/libxml2"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_one_allocator_for_all_threads.c",
+      "language": "c",
+      "link_with": [
+        "xml2"
+      ],
+      "extra_cflags": [
+        "-I{prefix}/include/libxml2"
+      ],
+      "runtime_timeout_s": 10.0
     }
   ]
 }

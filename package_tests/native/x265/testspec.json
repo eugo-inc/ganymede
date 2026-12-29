@@ -1,0 +1,27 @@
+{
+  "name": "x265",
+  "kind": "shared-libs-with-cli",
+  "expected_artifacts": [
+    "include/x265.h",
+    "include/x265_config.h",
+    "lib64/libx265.so.224",
+    "lib64/libhdr10plus.so",
+    "lib64/pkgconfig/x265.pc",
+    "bin/x265"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libx265.so.224"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main_encode_x265.c",
+      "language": "c",
+      "link_with": [
+        "x265"
+      ],
+      "runtime_timeout_s": 60.0
+    }
+  ]
+}

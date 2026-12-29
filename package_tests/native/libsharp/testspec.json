@@ -1,0 +1,28 @@
+{
+  "name": "libsharp",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "include/libsharp/sharp.h",
+    "include/libsharp/sharp_geomhelpers.h",
+    "include/libsharp/sharp_almhelpers.h",
+    "include/libsharp/sharp_cxx.h",
+    "lib64/libsharp.so",
+    "lib64/libsharp.so.0",
+    "lib64/pkgconfig/libsharp.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libsharp.so.0"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.c",
+      "language": "c",
+      "link_with": [
+        "sharp",
+        "m"
+      ]
+    }
+  ]
+}

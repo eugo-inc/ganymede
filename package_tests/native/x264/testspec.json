@@ -1,0 +1,27 @@
+{
+  "name": "x264",
+  "kind": "shared-libs-with-cli",
+  "expected_artifacts": [
+    "include/x264.h",
+    "include/x264_config.h",
+    "lib64/libx264.so.165",
+    "lib64/pkgconfig/x264.pc",
+    "bin/x264",
+    "share/bash-completion/completions/x264"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libx264.so.165"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main_encode_x264.c",
+      "language": "c",
+      "link_with": [
+        "x264"
+      ],
+      "runtime_timeout_s": 60.0
+    }
+  ]
+}

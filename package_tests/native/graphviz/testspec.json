@@ -15,6 +15,16 @@
   "smoke_run": null,
   "test_programs": [
     {
+      "source": "main_security.c",
+      "language": "c",
+      "link_with": [
+        "gvc",
+        "cgraph",
+        "cdt"
+      ],
+      "runtime_timeout_s": 30.0
+    },
+    {
       "source": "main.c",
       "language": "c",
       "link_with": [

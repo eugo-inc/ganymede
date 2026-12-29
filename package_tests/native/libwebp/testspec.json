@@ -60,6 +60,14 @@
       "link_with": [
         "webp"
       ]
+    },
+    {
+      "source": "main_crop_transparency.c",
+      "language": "c",
+      "link_with": [
+        "webp"
+      ],
+      "runtime_timeout_s": 30.0
     }
   ]
 }

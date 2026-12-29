@@ -28,6 +28,15 @@
         "m"
       ],
       "runtime_timeout_s": 60.0
+    },
+    {
+      "source": "main_growing_picture.c",
+      "language": "c",
+      "link_with": [
+        "vpx",
+        "m"
+      ],
+      "runtime_timeout_s": 60.0
     }
   ]
 }

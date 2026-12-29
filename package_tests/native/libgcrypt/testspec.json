@@ -51,6 +51,15 @@
         "gpg-error"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_rsa_pkcs1.c",
+      "language": "c",
+      "link_with": [
+        "gcrypt",
+        "gpg-error"
+      ],
+      "runtime_timeout_s": 60.0
     }
   ]
 }

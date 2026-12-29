@@ -1,0 +1,28 @@
+{
+  "name": "erfa",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "include/erfa.h",
+    "include/erfam.h",
+    "include/erfaextra.h",
+    "lib64/liberfa.so",
+    "lib64/liberfa.so.1",
+    "lib64/pkgconfig/erfa.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/liberfa.so.1",
+    "lib64/liberfa.so.1.*"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.c",
+      "language": "c",
+      "link_with": [
+        "erfa",
+        "m"
+      ]
+    }
+  ]
+}

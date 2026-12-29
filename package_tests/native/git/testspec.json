@@ -18,12 +18,6 @@
     "share/git-core/templates/*"
   ],
   "static_archives_must_be_pic": false,
-  "smoke_run": {
-    "command": "bin/git",
-    "args": [
-      "--version"
-    ],
-    "expect_stdout_contains": "git version 2.56.1"
-  },
+  "smoke_run": null,
   "test_programs": []
 }

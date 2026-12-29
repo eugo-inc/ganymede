@@ -1,0 +1,36 @@
+{
+  "name": "wcslib",
+  "kind": "shared-libs-with-cli",
+  "expected_artifacts": [
+    "bin/HPXcvt",
+    "bin/fitshdr",
+    "bin/sundazel",
+    "bin/tofits",
+    "bin/wcsware",
+    "include/wcslib/wcs.h",
+    "include/wcslib/wcslib.h",
+    "include/wcslib/wcsconfig.h",
+    "lib64/libwcs.so",
+    "lib64/libwcs.so.8",
+    "lib64/pkgconfig/wcslib.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libwcs.so.8",
+    "lib64/libwcs.so.8.*"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.c",
+      "language": "c",
+      "link_with": [
+        "wcs",
+        "m"
+      ],
+      "extra_cflags": [
+        "-I{prefix}/include/wcslib"
+      ]
+    }
+  ]
+}

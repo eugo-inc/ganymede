@@ -1,0 +1,45 @@
+{
+  "name": "healpix_cxx",
+  "kind": "shared-libs-with-cli",
+  "expected_artifacts": [
+    "bin/alice3",
+    "bin/alm2map_cxx",
+    "bin/anafast_cxx",
+    "bin/calc_powspec",
+    "bin/compute_weights",
+    "bin/hotspots_cxx",
+    "bin/map2tga",
+    "bin/median_filter_cxx",
+    "bin/mult_alm",
+    "bin/needlet_tool",
+    "bin/rotalm_cxx",
+    "bin/smoothing_cxx",
+    "bin/syn_alm_cxx",
+    "bin/udgrade_cxx",
+    "bin/udgrade_harmonic_cxx",
+    "include/healpix_cxx/healpix_base.h",
+    "include/healpix_cxx/healpix_map.h",
+    "include/healpix_cxx/alm.h",
+    "include/healpix_cxx/alm_healpix_tools.h",
+    "lib64/libhealpix_cxx.so",
+    "lib64/libhealpix_cxx.so.4",
+    "lib64/pkgconfig/healpix_cxx.pc"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libhealpix_cxx.so.4"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.cc",
+      "language": "cpp",
+      "link_with": [
+        "healpix_cxx"
+      ],
+      "extra_cflags": [
+        "-I{prefix}/include/healpix_cxx"
+      ]
+    }
+  ]
+}

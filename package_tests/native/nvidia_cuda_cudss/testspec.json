@@ -1,0 +1,24 @@
+{
+  "name": "nvidia_cuda_cudss",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "lib64/libcudss.so",
+    "lib64/libcudss.so.1",
+    "lib64/libcudss_commlayer_nccl.so",
+    "lib64/libcudss_commlayer_openmpi.so",
+    "lib64/libcudss_mtlayer_gomp.so",
+    "lib64/libcudss_mtlayer_gomp.so.1",
+    "include/cudss.h",
+    "include/cudss_data_types.h",
+    "include/cudss_distributed_interface.h",
+    "include/cudss_threading_interface.h"
+  ],
+  "expected_artifact_globs": [
+    "lib64/libcudss.so.1.*",
+    "lib64/libcudss.so.1",
+    "lib64/libcudss_mtlayer_gomp.so.1"
+  ],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": []
+}

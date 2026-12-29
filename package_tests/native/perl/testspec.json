@@ -14,7 +14,9 @@
     "lib64/perl5/5.44/auto/ODBM_File/ODBM_File.so",
     "lib64/perl5/5.44/auto/POSIX/POSIX.so",
     "lib64/perl5/5.44/auto/threads/threads.so",
+    "lib64/perl5/5.44/auto/Encode/JP/JP.so",
     "share/perl5/5.44/FindBin.pm",
+    "share/perl5/5.44/pod/perldiag.pod",
     "share/man/man1/perl.1"
   ],
   "expected_artifact_globs": [],

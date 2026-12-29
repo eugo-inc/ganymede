@@ -31,6 +31,14 @@
       "source": "main_preload_override.c",
       "language": "c",
       "runtime_timeout_s": 20.0
+    },
+    {
+      "source": "main_fork_children.c",
+      "language": "c",
+      "link_with": [
+        "mimalloc"
+      ],
+      "runtime_timeout_s": 180.0
     }
   ]
 }

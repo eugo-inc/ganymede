@@ -1,0 +1,59 @@
+{
+  "name": "ng_log",
+  "kind": "shared-libs-only",
+  "expected_artifacts": [
+    "lib64/libng-log.so",
+    "lib64/pkgconfig/libng-log.pc",
+    "lib64/cmake/ng-log/ng-log-config.cmake",
+    "include/ng-log/logging.h"
+  ],
+  "expected_artifact_globs": [],
+  "static_archives_must_be_pic": false,
+  "smoke_run": null,
+  "test_programs": [
+    {
+      "source": "main.cpp",
+      "language": "cpp",
+      "link_with": [
+        "ng-log"
+      ],
+      "extra_cflags": [
+        "-DNGLOG_USE_EXPORT"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_check.cpp",
+      "language": "cpp",
+      "link_with": [
+        "ng-log"
+      ],
+      "extra_cflags": [
+        "-DNGLOG_USE_EXPORT"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_vlog.cpp",
+      "language": "cpp",
+      "link_with": [
+        "ng-log"
+      ],
+      "extra_cflags": [
+        "-DNGLOG_USE_EXPORT"
+      ],
+      "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_sink.cpp",
+      "language": "cpp",
+      "link_with": [
+        "ng-log"
+      ],
+      "extra_cflags": [
+        "-DNGLOG_USE_EXPORT"
+      ],
+      "runtime_timeout_s": 10.0
+    }
+  ]
+}

@@ -2,7 +2,7 @@
  * SPDX-License-Identifier: BSD-3-Clause
  * Copyright (c) 2026, Eugo, Inc.
  *
- * Functional check for json_cpp: numeric; calls Json::writeString().
+ * Functional check for json_cpp: numeric; calls Json::writeString(), Json::Value().
  */
 
 /* The checks below are assert() calls: keep them active even under -DNDEBUG. */
@@ -77,6 +77,24 @@ int main(void) {
     Json::Value forty_two(42);
     const std::string s = forty_two.asString();
     assert(s == "42");
+
+    bool is_refused = false;
+    try {
+        (void)Json::Value(18446744073709551616.0).asUInt64(); /* 2^64 */
+    } catch (const Json::LogicError&) {
+        is_refused = true;
+    }
+    assert(is_refused);
+    is_refused = false;
+    try {
+        (void)Json::Value(9223372036854775808.0).asInt64(); /* 2^63 */
+    } catch (const Json::LogicError&) {
+        is_refused = true;
+    }
+    assert(is_refused);
+
+    /* A fraction below one is cut to 0, as 1.5 is cut to 1 (the same change). */
+    assert(Json::Value(0.5).asUInt() == 0U);
 
     return 0;
 }

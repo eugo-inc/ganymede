@@ -60,6 +60,16 @@
         "icudata"
       ],
       "runtime_timeout_s": 10.0
+    },
+    {
+      "source": "main_nothing_is_freed_at_the_end.c",
+      "language": "c",
+      "link_with": [
+        "icui18n",
+        "icuuc",
+        "icudata"
+      ],
+      "runtime_timeout_s": 30.0
     }
   ]
 }
