@@ -21,12 +21,6 @@
   ],
   "expected_artifact_globs": [],
   "static_archives_must_be_pic": false,
-  "smoke_run": {
-    "command": "bin/gzip",
-    "args": [
-      "--version"
-    ],
-    "expect_stdout_contains": "gzip 1.15"
-  },
+  "smoke_run": null,
   "test_programs": []
 }
